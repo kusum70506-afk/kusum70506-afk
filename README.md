@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi 👋 I'm Kusum, a Final Year B.Tech Student
 
-<!--
-**kusum70506-afk/kusum70506-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Aspiring Full-Stack Developer & Problem Solver**  
+🌱 Currently learning MERN technologies and improving my skills in web development and databases  
+📚 Passionate about coding, DSA, and building meaningful projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+
+**Programming Languages:**  
+Java | C | C# | Python  
+
+**Web Development:**  
+HTML | CSS | JavaScript  
+
+**Databases:**  
+MySQL | MongoDB  
+
+**Other:**  
+Data Structures & Algorithms (DSA) using Java  
+MERN stack (learning)  
+
+---
+## 📌 Projects
+- 🌸 Flower Boutique
+
+---
+
+## 📌 Current Focus
+
+- Working on projects to apply my skills practically  
+- Strengthening DSA and problem-solving skills  
+- Learning MERN stack to become a full-stack developer  
+
+---
+
+## 🎯 Goal
+
+Looking for opportunities to learn, grow, and contribute to real-world projects while expanding my technical knowledge.  
+
+---
+
+## 🌟 Connect with Me
+
+- GitHub: [https://github.com/kusum70506-afk](https://github.com/kusum70506-afk)  
+- Email: kusum70506@gmail.com 
